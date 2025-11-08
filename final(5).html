@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honda CBR Comparison</title>
+  <link rel="stylesheet" href="123.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+  <style>
+    
+    html { scroll-behavior: smooth; }
+    body {
+      background: radial-gradient(circle at center, #000 60%, #111);
+      font-family: "Microsoft JhengHei", "PingFang TC", "Heiti TC", Arial, sans-serif;
+      color: white; margin: 0; padding: 0; overflow-x: hidden;
+    }
+    h1 {
+      color: orange; text-align: center; margin-top: 40px;
+      font-size: 2.5em; letter-spacing: 2px;
+      text-shadow: 0 0 15px rgba(255,165,0,0.4);
+    }
+
+
+    #header {
+      text-align: center;
+      padding: 50px 0;
+      background: linear-gradient(180deg, #111, #000);
+    }
+    .bike-section {
+      width: 50%;
+      float: left;
+      text-align: center;
+      height: 600px;
+      position: relative;
+    }
+    .bike-section img {
+      width: 80%;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: transform 0.6s ease, box-shadow 0.6s ease;
+      box-shadow: 0 0 25px rgba(255,165,0,0.2);
+    }
+    .bike-section img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(255,165,0,0.6);
+    }
+    .bike-section p { font-size: 1.1em; color: #ccc; }
+    .source { font-size: 0.9em; color: #888; }
+    .source a { color: orange; text-decoration: none; }
+    .source a:hover { text-decoration: underline; }
+
+    
+    .table-container {
+      width: 90%; margin: 0 auto 60px auto;
+      overflow-x: auto; border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255,165,0,0.2);
+    }
+    table {
+      width: 100%; border-collapse: collapse;
+      background-color: rgba(26,26,26,0.95);
+      border-radius: 15px; overflow: hidden;
+    }
+    th, td {
+      padding: 15px; text-align: center;
+      border: 1px solid rgba(255,165,0,0.4);
+    }
+    th {
+      background: linear-gradient(90deg, orange, #ff6600);
+      color: black; font-size: 18px;
+    }
+    tr:nth-child(even) { background-color: #1a1a1a; }
+    tr:hover { background-color: #292929; transition: background-color 0.3s ease; }
+
+    /* === 馬力條 === */
+    .bar {
+      height: 20px; border-radius: 10px;
+      animation: grow 2s ease-out forwards;
+      box-shadow: 0 0 10px rgba(255,165,0,0.5);
+    }
+    @keyframes grow { from {width: 0%;} to {width: var(--target);} }
+
+    /* === 分隔線 === */
+    hr {
+      border: none; height: 3px;
+      background: linear-gradient(90deg, orange, transparent);
+      width: 80%; margin: 40px auto;
+    }
+
+    /* === 總結 === */
+    #summary {
+      background: linear-gradient(180deg, #111, #000);
+      color: white; padding: 40px;
+      border-top: 2px solid orange;
+      box-shadow: 0 -5px 15px rgba(255,165,0,0.2);
+    }
+
+    /* === 回頂端按鈕 === */
+    button {
+      position: fixed;
+      bottom: 25px; right: 25px;
+      background: linear-gradient(45deg, orange, red);
+      color: black; border: none;
+      padding: 12px 18px;
+      border-radius: 50px;
+      font-weight: bold; font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(255,165,0,0.4);
+      transition: all 0.3s ease;
+      z-index: 999;
+    }
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(255,165,0,0.7);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header 區 ===== -->
+  <div id="header">
+    <h1>Honda CBR650R vs CBR500R 的差異</h1>
+
+    <div class="bike-section">
+      <a href="cbr650r.png" class="glightbox" data-gallery="cbr650">
+        <img src="cbr650r.png" alt="Honda CBR650R">
+      </a>
+
+      <a href="cbr650r-2.png" class="glightbox" data-gallery="cbr650" data-title="CBR650R 車尾預覽"></a>
+      <a href="cbr650r-3.png" class="glightbox" data-gallery="cbr650" data-title="CBR650R 車頭預覽"></a>
+      <a href="cbr650r-4.png" class="glightbox" data-gallery="cbr650" data-title="CBR650R 2023年式"></a>
+
+
+      <p>Honda CBR650R - 649cc 直列四缸</p>
+      <p class="source">
+        圖片來源：
+        <a href="https://moto.honda-taiwan.com.tw/motor/Detail/b95ddcdd-23ef-4384-bd47-c74b2ffced27" target="_blank">台灣本田重機</a>
+      </p>
+    </div>
+
+    <div class="bike-section">
+      <a href="cbr500r.png" class="glightbox" data-gallery="cbr500">
+        <img src="cbr500r.png" alt="Honda CBR500R">
+      </a>
+
+      <a href="cbr500r-2.png" class="glightbox" data-gallery="cbr500" data-title="CBR500R 車尾預覽"></a>
+      <a href="cbr500r-3.png" class="glightbox" data-gallery="cbr500" data-title="CBR500R 車頭預覽"></a>
+      <a href="cbr500r-4.png" class="glightbox" data-gallery="cbr500" data-title="CBR500R 2023年式"></a>
+
+      <p>Honda CBR500R - 471cc 並列雙缸</p>
+      <p class="source">
+        圖片來源：
+        <a href="https://moto.honda-taiwan.com.tw/motor/Detail/967edb45-bcb1-4fb6-a1fd-6398b24e7e88" target="_blank">台灣本田重機</a>
+      </p>
+    </div>
+    <div style="clear: both;"></div>
+  </div>
+
+  <hr>
+
+  <!-- ===== 規格比較 ===== -->
+  <div id="article">
+    <h1>車款型錄比較</h1>
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>項目</th><th>CBR500R</th><th>CBR650R</th>
+        </tr>
+        <tr><td>排氣量 / 引擎型式</td><td>471 cc，液冷並列雙缸</td><td>649 cc，液冷直列四缸</td></tr>
+        <tr><td>最大馬力 / 扭力</td>
+          <td>約 47.5 (台規50) PS / 8,600 rpm；43 Nm / 6,500 rpm</td>
+          <td>約 93.9 (台規75) PS / 12,000 rpm；64 Nm / 9,500 rpm</td>
+        </tr>
+        <tr><td>傳動系統</td><td>6速手排，Assist/Slipper 離合器</td><td>6速手排，Assist/Slipper 離合器（可選 E-Clutch）</td></tr>
+        <tr><td>前 / 後懸吊</td><td>41 mm Showa 前叉 / Pro-link 後避震</td><td>41 mm Showa SFF-BP 倒叉 / 連桿單槍避震</td></tr>
+        <tr><td>座高 / 車重</td><td>785 mm / 約 192 kg</td><td>810 mm / 約 209 kg（E-Clutch 約 211 kg）</td></tr>
+        <tr><td>油箱容量</td><td>17.1 L</td><td>15.4 L</td></tr>
+        <tr><td>官方售價</td><td>NT$299,000</td><td>NT$389,000 / (E-clutch) NT$409,000</td></tr>
+        <tr><td>特色</td><td>輕巧、入門、中量級跑車</td><td>高輸出、進階配備、四缸聲浪</td></tr>
+      </table>
+    </div>
+
+    <div style="width: 80%; margin: 40px auto; color: white;">
+      <p>馬力比較 (CBR500R vs CBR650R)</p>
+      <div style="background:#333; border-radius:10px; overflow:hidden;">CBR500R
+        <div class="bar" style="--target: 50%; background:orange;"></div>
+      </div>
+      <div style="background:#333; border-radius:10px; overflow:hidden; margin-top:5px;">CBR650R
+        <div class="bar" style="--target: 100%; background:red;"></div>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- ===== 聲浪比較 ===== -->
+    <h1>🎧 引擎聲浪比較</h1>
+    <div class="table-container">
+      <table>
+        <tr><th>項目</th><th>CBR500R</th><th>CBR650R</th></tr>
+        <tr>
+          <td>排氣量 / 引擎型式</td>
+          <td>471 cc，液冷並列雙缸</td>
+          <td>649 cc，液冷直列四缸</td>
+        </tr>
+        <tr>
+          <td>低轉聲浪</td>
+          <td><audio controls><source src="low power cbr500r-sound.m4a" type="audio/mp4"></audio></td>
+          <td><audio controls><source src="low power cbr650r-sound.m4a" type="audio/mp4"></audio></td>
+        </tr>
+        <tr>
+          <td>高轉聲浪</td>
+          <td><audio controls><source src="high power cbr500r-sound.m4a" type="audio/mp4"></audio></td>
+          <td><audio controls><source src="high power cbr650r-sound.m4a" type="audio/mp4"></audio></td>
+        </tr>
+      </table>
+    </div>
+
+    <div id="summary">
+      <h2 style="color:orange;">總結建議</h2>
+      <p><b>CBR500R：</b> 適合初學者、通勤與偶爾熱血，價格實惠。</p>
+      <p><b>CBR650R：</b> 適合追求聲浪、動力與高轉激情的本田魂騎士。</p>
+    </div>
+  </div>
+
+  
+  <button onclick="window.scrollTo({top:0, behavior:'smooth'})">↑ Top</button>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script>
+    const lightbox = GLightbox({
+      touchNavigation: true,
+      loop: true,
+      zoomable: true,
+      autoplayVideos: true,
+    });
+  </script>
+
+  
+</body>
+</html>
+
